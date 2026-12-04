@@ -107,7 +107,10 @@
       '<div><p class="footer-heading">Navegación</p>'+nh+'</div>'+
       '<div><p class="footer-heading">Más</p>'+mh+'</div>'+
       '<div><p class="footer-heading">Tools &amp; Games</p>'+th+'</div>'+
-      '</div><div class="footer-bottom"><p class="footer-copy">&copy; '+new Date().getFullYear()+' La Orden del Tabernero Errante &nbsp;|&nbsp; D&amp;D 5e &nbsp;|&nbsp; lodte.com.ar</p></div></div></footer>';
+      '</div><div class="footer-bottom"><p class="footer-copy">&copy; '+new Date().getFullYear()+' La Orden del Tabernero Errante &nbsp;|&nbsp; D&amp;D 5e &nbsp;|&nbsp; lodte.com.ar</p>'+
+      // Licencia CC-BY-4.0 del SRD que consulta El Tabernero: Wizards pide esta
+      // declaración tal cual, y ninguna otra mención.
+      '<p class="footer-copy" style="margin-top:6px;font-size:11px;opacity:.75;">Esta obra incluye material procedente del documento de referencia del sistema 5.2.1 (&ldquo;SRD 5.2.1&rdquo;) de Wizards of the Coast LLC, disponible en <a href="https://www.dndbeyond.com/srd" target="_blank" rel="noopener noreferrer" class="footer-link" style="display:inline;">https://www.dndbeyond.com/srd</a>. La licencia sobre el SRD 5.2.1 se concede de acuerdo con la licencia internacional de atribución/reconocimiento 4.0 de Creative Commons, disponible en <a href="https://creativecommons.org/licenses/by/4.0/legalcode" target="_blank" rel="noopener noreferrer" class="footer-link" style="display:inline;">https://creativecommons.org/licenses/by/4.0/legalcode</a>.</p></div></div></footer>';
   }
 
   // ══════════════════════════════════════════
